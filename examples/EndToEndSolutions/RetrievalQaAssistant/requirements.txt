@@ -11,6 +11,6 @@ diskcache==5.6.3
 playwright==1.44.0
 treelib==1.7.0
 mysql-connector-python==8.4.0
-llama-index==0.10.38
+llama-index==0.13.0
 llama-index-llms-dashscope==0.1.2
 llama-index-indices-managed-dashscope-custom==0.1.1
